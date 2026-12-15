@@ -6,12 +6,12 @@ export const profile = {
   initials: "VT",
   role: "Computer Science Student",
   intro:
-    "I’m a Computer Science student interested in system security and protecting data. I enjoy analyzing problems, understanding how systems work, and finding ways to reduce security risks. Through my phishing website detection project and foundational cybersecurity studies, I’m building the skills to become a System Security Engineer who helps make systems safer and more reliable.",
+    "Fourth-year Computer Science student at Bangkok University seeking a Business Analyst internship. Experienced in collecting and analyzing user feedback, investigating system issues, and contributing to software testing, documentation, and interface development. Interested in understanding user needs and translating them into clear system requirements. Brings a technical foundation in software development and databases, along with teamwork and problem-solving skills.",
   email: "vachiravit.tunt@gmail.com",
   phone: "095-627-9484",
   location: "Pathum Tani, Thailand",
   availability: "Open to internships & collaborations",
-  currentFocus: "System Security",
+  currentFocus: "Business Analyst",
   resumeUrl: "/resume.pdf",
   // ใส่รูปที่ public/profile.png แล้วเปลี่ยนเป็น "/profile.png"
   photo: "/profile.jpg",
