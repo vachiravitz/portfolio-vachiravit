@@ -11,7 +11,7 @@ export function Skills() {
       <div className="skills-grid reference-skills">
         {skillGroups.map((group, index) => (
           <MotionReveal key={group.title} className={`skill-position skill-position-${index + 1}`} delay={index * 0.06}>
-            <article className="skill-group">
+            <article className={`skill-group${group.title === "Soft Skills" ? " skill-group-soft-skills" : ""}`}>
               <header>
                 <span>{String(index + 1).padStart(2, "0")}</span>
                 <h3>{group.title}</h3>
