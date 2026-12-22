@@ -9,13 +9,12 @@ export async function generateMetadata(): Promise<Metadata> {
   const host = headerList.get("x-forwarded-host") ?? headerList.get("host") ?? "localhost:3000";
   const protocol = headerList.get("x-forwarded-proto") ?? (host.includes("localhost") ? "http" : "https");
   const baseUrl = new URL(`${protocol}://${host}`);
-  const socialImage = new URL("/og.png", baseUrl).toString();
 
   return {
     metadataBase: baseUrl,
     title: {
       default: "Vachiravit Tuntipoonpon — Business Analyst",
-      template: "%s | Your Name",
+      template: "%s | Vachiravit Tuntipoonpon",
     },
     description:
       "Business Analyst portfolio exploring user needs, product workflows, data, and delivery.",
@@ -27,13 +26,11 @@ export async function generateMetadata(): Promise<Metadata> {
       title: "Connecting Problems to Product Decisions",
       description: "Business Analysis × Product Thinking",
       type: "website",
-      images: [{ url: socialImage, width: 1536, height: 1024, alt: "Vachiravit Tuntipoonpon business analyst portfolio" }],
     },
     twitter: {
       card: "summary_large_image",
       title: "Connecting Problems to Product Decisions",
       description: "Business Analysis × Product Thinking",
-      images: [socialImage],
     },
   };
 }
