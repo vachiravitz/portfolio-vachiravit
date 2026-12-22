@@ -7,7 +7,7 @@ import { SectionHeading } from "../components/SectionHeading";
 export function Skills() {
   return (
     <section id="skills" className="section-shell content-section">
-      <MotionReveal><SectionHeading index="02" eyebrow="Skills" title="Analysis, data & delivery." description="The methods and tools I have used across coursework and team projects." /></MotionReveal>
+      <MotionReveal><SectionHeading index="02" eyebrow="Skills" title="My Skill & Tools." description="A focused toolkit for building, designing, and working effectively with others." /></MotionReveal>
       <div className="skills-grid reference-skills">
         {skillGroups.map((group, index) => (
           <MotionReveal key={group.title} className={`skill-position skill-position-${index + 1}`} delay={index * 0.06}>
