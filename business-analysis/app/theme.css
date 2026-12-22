@@ -11,8 +11,6 @@
 
 /* ==================== ทั้งเว็บไซต์ ==================== */
 :root {
-  --font-geist-sans: "Segoe UI";
-  --font-geist-mono: Consolas;
   --theme-page-background: #090f17;
   --theme-main-text: #edf5f8;
   --theme-main-accent: #59dece;
