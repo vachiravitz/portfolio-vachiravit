@@ -49,11 +49,10 @@ export const skillGroups: { title: string; skills: SkillItem[] }[] = [
   {
     title: "Soft Skills",
     skills: [
+      { name: "Analytical Thinking" },
+      { name: "Teamwork and Collaboration" },
       { name: "Adaptability" },
-      { name: "Creativity" },
-      { name: "Time Management" },
-      { name: "Problem Solving" },
-      { name: "Positive Energy" },
+      { name: "Good communication with international people" },
     ],
   },
 
