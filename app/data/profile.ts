@@ -6,12 +6,12 @@ export const profile = {
   initials: "VT",
   role: "Computer Science Student",
   intro:
-    "Fourth-year Computer Science student at Bangkok University seeking a Business Analyst internship. Experienced in collecting and analyzing user feedback, investigating system issues, and contributing to software testing, documentation, and interface development. Interested in understanding user needs and translating them into clear system requirements. Brings a technical foundation in software development and databases, along with teamwork and problem-solving skills.",
+    "Fourth-year Computer Science student at Bangkok University with hands-on experience building web and mobile applications, integrating databases, and maintaining game server systems. Contributed to an award-winning AI analytics dashboard and developed a real-time Flutter/Firebase matchmaking app.",
   email: "vachiravit.tunt@gmail.com",
   phone: "095-627-9484",
   location: "Pathum Tani, Thailand",
   availability: "Open to internships & collaborations",
-  currentFocus: "Business Analyst",
+  currentFocus: "Developer",
   resumeUrl: "/resume.pdf",
   // ใส่รูปที่ public/profile.png แล้วเปลี่ยนเป็น "/profile.png"
   photo: "/profile.jpg",
